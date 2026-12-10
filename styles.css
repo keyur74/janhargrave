@@ -535,8 +535,8 @@ a { color: inherit; text-decoration: none; transition: all var(--transition); }
 }
 .social-link:hover { background: var(--plum); border-color: var(--plum); transform: translateY(-2px); box-shadow: 0 6px 16px rgba(152, 8, 97, 0.35); }
 .footer-bottom { padding-top: 22px; font-size: 0.82rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: rgba(249, 246, 248, 0.58); }
-.footer-credit { color: #f472b6; font-weight: 800; border-bottom: 1px solid rgba(244, 114, 182, 0.5); padding-bottom: 1px; }
-.footer-credit:hover { color: #ffffff; border-bottom-color: #ffffff; }
+.footer-credit { color: #f472b6; font-weight: 800; }
+.footer-credit:hover { color: #ffffff; }
 
 /* Subtle Executive Scroll Reveal */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
