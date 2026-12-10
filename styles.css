@@ -148,7 +148,7 @@ a { color: inherit; text-decoration: none; transition: all var(--transition); }
   position: fixed;
   top: 0;
   left: 0;
-  width: min(320px, 84vw);
+  width: 100%;
   height: 100vh;
   z-index: 300;
   background: #ffffff;
