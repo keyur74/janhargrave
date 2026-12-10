@@ -445,16 +445,16 @@ a { color: inherit; text-decoration: none; transition: all var(--transition); }
 }
 .book-card:hover { transform: translateY(-4px); border-color: rgba(152, 8, 97, 0.45); box-shadow: 0 16px 34px rgba(20, 11, 18, 0.1); }
 .book-cover {
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
   background: #0c0c0e;
   overflow: hidden;
-  padding: 12px;
+  padding: 0;
   margin-bottom: 0;
   display: flex;
   align-items: center;
   justify-content: center;
 }
-.book-cover img { width: 100%; height: 100%; object-fit: contain; object-position: center; border-radius: 0; }
+.book-cover img { width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 0; }
 .book-card-body {
   padding: 18px 20px 22px;
   display: flex;
