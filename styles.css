@@ -548,4 +548,5 @@ a { color: inherit; text-decoration: none; transition: all var(--transition); }
   .grid-4, .form-grid { grid-template-columns: 1fr; }
   .section-pad { padding: 64px 0; }
   .hero-exec { padding: 52px 0; }
+  .hero-actions .btn, #about .btn, #books .btn { width: 100%; }
 }
